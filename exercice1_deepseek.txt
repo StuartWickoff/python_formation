@@ -1,0 +1,41 @@
+Exercice : Gestionnaire de notes pondérées
+
+Objectif : écrire un script qui calcule une moyenne pondérée à partir de saisies utilisateur.
+
+Consignes :
+
+1. Écrire une fonction `saisir_notes()` qui :
+   - ne prend aucun paramètre
+   - retourne deux listes : une liste de notes (float) et une liste de coefficients (float ou int)
+   - utilise une boucle while pour demander à l'utilisateur une note et son coefficient, jusqu'à ce que l'utilisateur tape "fin" à la place d'une note
+   - gère les erreurs de saisie : si l'utilisateur entre un texte qui n'est pas "fin" ni un nombre valide, on lui redemande sans planter
+   - N'utilise pas `break` ni `sys.exit()` pour sortir de la boucle : utilise une variable booléenne ou un `return` pour sortir de la fonction
+
+2. Écrire une fonction `calculer_moyenne(notes, coeffs)` qui :
+   - prend deux listes en paramètres
+   - retourne la moyenne pondérée (float)
+   - gère le cas où la liste est vide (retourne 0.0 ou lève une exception, au choix, mais sans planter le programme)
+
+3. Écrire une fonction `afficher_resultat(moyenne)` qui :
+   - prend un float en paramètre
+   - affiche la moyenne avec 2 décimales
+   - affiche un message selon le seuil :
+     * < 10 : "Insuffisant"
+     * 10 ≤ x < 12 : "Passable"
+     * 12 ≤ x < 14 : "Bien"
+     * 14 ≤ x < 16 : "Très bien"
+     * ≥ 16 : "Excellent"
+
+4. Écrire une fonction `main()` qui :
+   - appelle `saisir_notes()`
+   - appelle `calculer_moyenne()` avec les listes obtenues
+   - appelle `afficher_resultat()` avec le résultat
+   - est exécutée uniquement si le script est lancé directement (pas d'import)
+
+Règles techniques :
+- Pas d'imports externes (bibliothèque standard uniquement)
+- Noms de variables en anglais
+- Commentaires en français pour les parties non triviales
+- Teste manuellement avec des cas : saisie vide, coefficient 0, note négative, lettres au lieu de chiffres
+
+À toi de jouer. Écris le code, teste-le, et reviens avec le code final ou le bug exact si tu coinces.
